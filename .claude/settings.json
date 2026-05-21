@@ -1,0 +1,11 @@
+{
+  "plansDirectory": "./.claude/plans",
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(npx nest generate *)",
+      "Bash(npx nest *)",
+      "Bash(npx jest *)"
+    ]
+  }
+}
